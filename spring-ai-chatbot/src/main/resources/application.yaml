@@ -1,0 +1,17 @@
+spring:
+  ai:
+    ollama:
+      chat:
+        options:
+          model: qwen2.5:3b
+          temperature: 0.7
+
+      embedding:
+        options:
+          model: nomic-embed-text
+
+          spring:
+            servlet:
+              multipart:
+                max-file-size: 10MB
+                max-request-size: 10MB
