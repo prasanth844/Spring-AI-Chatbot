@@ -1,4 +1,4 @@
-# Spring AI Chatbot
+[# Spring AI Chatbot
 
 An AI-powered chatbot REST API built with **Spring Boot**, **Spring AI**, and **Ollama** — running entirely on a local LLM with no external API dependency.
 
@@ -108,7 +108,7 @@ spring.servlet.multipart.max-request-size=10MB
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/prasanth844/Spring-AI-Chatbot.git
 cd spring-ai-chatbot
 
 # Run with Gradle
@@ -224,8 +224,3 @@ Responses are returned as `Flux<String>` and streamed to the client via Server-S
 - Add Spring Security for authenticated access
 - Build a React frontend connected to the streaming endpoints
 - Containerize the app and Ollama with Docker
-
----
-
-## License
-MIT
