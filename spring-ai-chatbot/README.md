@@ -1,4 +1,4 @@
-[# Spring AI Chatbot
+
 
 An AI-powered chatbot REST API built with **Spring Boot**, **Spring AI**, and **Ollama** — running entirely on a local LLM with no external API dependency.
 
